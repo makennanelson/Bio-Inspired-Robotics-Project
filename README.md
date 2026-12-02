@@ -8,6 +8,8 @@ Walking and running are tested as separate gaits. The robot does not switch betw
 
 How does ground stiffness affect energy use and foot contact during walking and running when leg stiffness and damping stay the same?
 
+(pivoted from making walking and running gaits switch automatically to doing them individually)
+
 ## Model
 
 The model has a torso, pelvis, thighs, shins, and feet. Each leg has a spring and damper. The knees and ankles have passive springs, and motors control the hips. During running, knee motors also move the legs during each step.
